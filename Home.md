@@ -1,1 +1,1 @@
-Welcome to the BEMSimpleLineGraph wiki!
+Welcome to the BEMSimpleLineGraph wiki. **BEMSimpleLineGraph** makes it easy to create and customize line graphs for iOS. More details and documentation will be available on this wiki in the next few days.
