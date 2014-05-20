@@ -1,4 +1,4 @@
-This page provides all the necessaries to implement <b>BEMSimpleLineGraph</b> to your project, and to draw your first graph.
+This page provides all the necessaries to implement <b>BEMSimpleLineGraph</b> to your project, and to draw your first graph!
 <a name='Installation'/>
 #Installation
 ###CocoPods
