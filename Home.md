@@ -19,4 +19,5 @@ Here are the main guidelines that define the project:
 ***
 <p align = center><a href="default.asp"><img src="http://s21.postimg.org/otdirb693/Animation.gif"></a></p>
 ***
-####Snapshots
+<p align = center><a href="default.asp"><img src="http://s27.postimg.org/z08w8smwz/Snapshots.png"></a></p>
+***
