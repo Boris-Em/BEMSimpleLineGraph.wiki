@@ -15,7 +15,7 @@ Here are the main guidelines that define the project:
 ####X-Axis
 ####Bézier Curves
 ***
-<p align = center><a href="default.asp"><img src="http://s14.postimg.org/b43nw590x/Calculation.png"></a></p>
+<p align = center><a href="default.asp"><img src="http://s23.postimg.org/licw6n2or/Calculation.png"></a></p>
 ***
 <p align = center><a href="default.asp"><img src="http://s21.postimg.org/otdirb693/Animation.gif"></a></p>
 ***
