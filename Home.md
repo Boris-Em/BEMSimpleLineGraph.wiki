@@ -12,9 +12,10 @@ Here are the main guidelines that define the project:
 #Feature Overview
 
 ####Touch Interactivity 
-####Data Source Calculation
-####Bézier Curves
 ####X-Axis
+####Bézier Curves
+***
+<p align = center><a href="default.asp"><img src="http://s14.postimg.org/b43nw590x/Calculation.png"></a></p>
 ***
 <p align = center><a href="default.asp"><img src="http://s21.postimg.org/otdirb693/Animation.gif"></a></p>
 ***
