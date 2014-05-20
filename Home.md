@@ -15,8 +15,7 @@ Here are the main guidelines that define the project:
 ####Data Source Calculation
 ####Bézier Curves
 ####X-Axis
-####Animation
+***
+<p align = center><a href="default.asp"><img src="http://s21.postimg.org/otdirb693/Animation.gif"></a></p>
+***
 ####Snapshots
-***
-<a href="default.asp"><img src="http://s29.postimg.org/57dn7ve3r/BEMSimple_Line_Graph_Main.png"></a></p>
-***
