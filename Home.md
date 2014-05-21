@@ -11,7 +11,6 @@ Here are the main guidelines that define the project:
 
 #Feature Overview
 
-####Touch Interactivity 
 ####X-Axis
 ####Bézier Curves
 ***
