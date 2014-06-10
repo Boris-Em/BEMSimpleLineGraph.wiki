@@ -7,3 +7,4 @@
 
 **Features**
 * [[Axis Labels]]
+* [[Entrance Animation]]
