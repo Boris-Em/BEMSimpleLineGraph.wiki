@@ -8,3 +8,4 @@
 **Features**
 * [[Axis Labels]]
 * [[Entrance Animation]]
+* [[Advanced Calculations ]]
