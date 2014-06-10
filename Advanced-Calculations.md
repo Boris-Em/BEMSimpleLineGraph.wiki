@@ -15,15 +15,15 @@ Calculates the median of all points on the line graph.
 
 * <b>Mode:</b> `calculatePointValueMode`
 
-Calculates the median of all points on the line graph.
+Calculates the mode of all points on the line graph.
 
 * <b>Standard deviation:</b> `calculateLineGraphStandardDeviation`
 
-Calculates the median of all points on the line graph.
+Calculates the standard deviation of all points on the line graph.
 
 * <b>Minimum:</b> `calculateMinimumPointValue`
 
-Calculates the median of all points on the line graph.
+Calculates the minimum value of all points on the line graph.
 
 * <b>Maximum:</b> `calculateMaximumPointValue`
 
