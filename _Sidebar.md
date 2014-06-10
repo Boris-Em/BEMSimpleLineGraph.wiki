@@ -1,4 +1,4 @@
-**Introduction**
+**Essentials**
 * [[Home]]
 * [[Getting Started]]
   * [[Installation|getting-started#installation]]
