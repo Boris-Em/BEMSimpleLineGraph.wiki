@@ -14,7 +14,7 @@ Here are the main guidelines that define the project:
 ####X-Axis
 ####Bézier Curves
 ***
-<p align = center><a href="default.asp"><img src="http://s27.postimg.org/48cpeql9v/Animation.gif"></a></p>
+<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Entrance-Animation"><img src="http://s27.postimg.org/48cpeql9v/Animation.gif"></a></p>
 ***
 <p align = center><a href="default.asp"><img src="http://s2.postimg.org/x95asiba1/Calculation.png"></a></p>
 ***
