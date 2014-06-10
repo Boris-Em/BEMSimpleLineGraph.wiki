@@ -12,7 +12,7 @@ Informs how much empty space is needed between each displayed label. Returning 0
 	
 <p align="center"><img src="http://img838.imageshack.us/img838/9329/tz01.png"/></p>	
 
-<p align="center"> On the left, <tt>numberOfGapsBetweenLabelsOnLineGraph:</tt> returns 0, in the middle it returns 1 and on the right it returns the number of points in the graph. </p>
+<p align="center"> <i>On the left, <tt>numberOfGapsBetweenLabelsOnLineGraph:</tt> returns 0, in the middle it returns 1 and on the right it returns the number of points in the graph. </i></p>
 
 **Label on X Axis**  
 The text to be displayed for each UILabel on the X-Axis at a given index. It should return as many strings as the number of points on the graph.
