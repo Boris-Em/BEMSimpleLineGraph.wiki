@@ -1,7 +1,7 @@
 In addition to recording and displaying data, <b>BEMSimpleLineGraph</b> can also perform advanced calculations with your data. All calculation methods are available publicly and begin with "calculate". 
 Here is the full list of the available calculations:  
 
-* <b>Average:</b> `calculatePointValueAverage
+* <b>Average:</b> `calculatePointValueAverage`
 
 Calculates the average (mean) of all points on the line graph.
 
