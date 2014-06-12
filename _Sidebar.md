@@ -10,3 +10,4 @@
 * [[Entrance Animation]]
 * [[Advanced Calculations ]]
 * [[Graph Snapshots]]
+* [[Bézier Curves]]
