@@ -1,0 +1,1 @@
+The iOS sample app included with this project demonstrates how to correctly setup and use BEMSimpleLineGraph. Some features of the library are not used in the sample app. They are all documented in this wiki.
