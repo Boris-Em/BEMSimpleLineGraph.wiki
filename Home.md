@@ -1,4 +1,6 @@
 #Work in Progress
+This wiki is currently a work in progress. The final goal of this wiki is to provide useful, detailed, and easy-to-navigate documentation for the entire BEMSimpleLineGraph Project. When completed, *all* documentation will be available on this wiki and only essential documentation will be included in the `Readme.md` file. This will take a lot of work and time - so please bear with us as we write the documentation.
+
 #What is BEMSimpleLineGraph?
 
 <b>BEMSimpleLineGraph</b> is a charting library that makes it easy to create beautiful line graphs for iOS.
@@ -7,7 +9,7 @@ Here are the main guidelines that define the project:
 * Lightweight
 * Highly customizable
 * Interactive
-* Focused on one type of graphs (line graphs)
+* Focused on one type of graph (line graphs)
 
 #Feature Overview
 
