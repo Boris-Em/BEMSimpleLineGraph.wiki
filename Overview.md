@@ -1,11 +1,5 @@
-<a name='overview'/>
-##Overview
-General overview coming soon.
+BEMSimpleLineGraph makes it easy to create and customize beautiful line graphs for iOS. It is easy to set-up and maintain in any project. The library also aims to be lightweight, highly customizable, and interactive. 
 
-<a name='contributions'/>
-##Contributions
-Any contribution is more than welcome! You can contribute through pull requests and issues on GitHub.
+This is not a library which supports a plethora of charts and graphs. It focuses on one type of graph and does it really well: line graphs.
 
-<a name='sample-app'/>
-##Sample App
-The iOS sample app included with this project demonstrates how to correctly setup and use <b>BEMSimpleLineGraph</b>. Some features of the library are not used in the sample app. They are all documented in [this wiki](https://github.com/Boris-Em/BEMSimpleLineGraph/wiki).
+Have a suggestion / idea / feature / bug fix? Want to contribute? Any contribution is more than welcome! You can contribute through pull requests and issues on GitHub.
