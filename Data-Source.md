@@ -1,3 +1,4 @@
+<a name='adding-data'/>
 ##Adding Data
 To populate your graph with data, you will need to implement at least two of the three available `BEMSimpleLineGraphDataSource` methods. The graph's data source (`BEMSimpleLineGraphDataSource`) is used to populate the graph with data. It works similar to some of Apple's UIKit objects. If you have ever used a `UITableView` or a `UICollectionView`, then this should be very straightforward, familiar, and flexible.
 
@@ -20,6 +21,7 @@ Informs the position of each point on the Y-Axis at a given index. This method i
 
 ***
 
+<a name='reloading-data'/>
 ##Reloading Data
 Similar to a UITableView's `reloadData` method, BEMSimpleLineGraph has a `reloadGraph` method. Call this method to reload all the data that is used to construct the graph, including points, axis, index arrays, colors, alphas, and so on. Calling this method will cause the line graph to call `layoutSubviews` on itself. The line graph will also call all of its data source and delegate methods again (to get the updated data).
 
@@ -33,6 +35,7 @@ Similar to a UITableView's `reloadData` method, BEMSimpleLineGraph has a `reload
 
 ***
 
+<a name='retrieving-data'/>
 ##Retrieving Data
 The values submitted through the data source delegate methods are saved / recorded. You can retrieve the line graph's current data points and X-Axis with the two methods below.
 
