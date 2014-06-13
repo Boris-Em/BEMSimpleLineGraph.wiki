@@ -3,7 +3,13 @@
 * [[Getting Started]]
   * [[Installation|getting-started#installation]]
   * [[Set-up|getting-started#set-up]]
-* [[About]]
+
+**About**
+* [[Overview]]
+* [[Requirements]]
+* [[License]]
+* [[Sample App]]
+* [[Support]]
 
 **Features**
 * [[Axis Labels]]
