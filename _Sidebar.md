@@ -13,7 +13,9 @@
 
 **Features**
 * [[Axis Labels]]
+  * [[X-Axis|axis-labels#X-Axis]]
+  * [[Y-Axis|axis-labels#Y-Axis]]
 * [[Entrance Animation]]
-* [[Advanced Calculations ]]
+* [[Advanced Calculations]]
 * [[Graph Snapshots]]
 * [[Bézier Curves]]
