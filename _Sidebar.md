@@ -3,6 +3,8 @@
 * [[Getting Started]]
   * [[Installation|getting-started#installation]]
   * [[Set-up|getting-started#set-up]]
+* [[Data Source]]  
+* [[Delegate]]  
 
 **About**
 * [[Overview]]
