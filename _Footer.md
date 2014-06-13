@@ -1,4 +1,4 @@
 <p align = center>[[Home]] |
 [[Getting Started]] | 
-[[About]]  
+[[Overview]]  
 </p>
