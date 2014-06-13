@@ -1,5 +1,6 @@
 <b>BEMSimpleLineGraph</b> offers an easy way to include labels along the graph's axis.
 
+<a name='X-Axis'/>
 ##X-Axis
 To add labels along the X-Axis, simply implement the two followings methods: `numberOfGapsBetweenLabelsOnLineGraph:` and `lineGraph:labelOnXAxisForIndex:`.
 
@@ -26,5 +27,6 @@ The property `colorXaxisLabel` controls the color of the text of the UILabels on
 
 	@property (strong, nonatomic) UIColor *colorXaxisLabel;
 
+<a name='Y-Axis'/>
 ##Y-Axis
 The [master branch](https://github.com/Boris-Em/BEMSimpleLineGraph) of the project doesn't support labels on the Y-axis for now. It is expected to be supported with the release of the v3.0. However, this feature is supported on the [feature branch](https://github.com/Boris-Em/BEMSimpleLineGraph/tree/feature). Please make sure to read the [feature branch warning](https://github.com/Boris-Em/BEMSimpleLineGraph/tree/feature#feature-branch-warning) before working with it.
