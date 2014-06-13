@@ -11,8 +11,8 @@ This wiki is currently a work in progress. The final goal of this wiki is to pro
 
 ##Feature Overview
 
-####X-Axis
-Axis information coming soon.
+###[[Axis Labels]]
+(Pretty picture coming soon, for now just click on the link)
 ***
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Bézier-Curves"><img src="http://s2.postimg.org/kky3y9int/Bezier_Curves.png"></a></p>
 ***
