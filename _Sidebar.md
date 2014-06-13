@@ -4,6 +4,9 @@
   * [[Installation|getting-started#installation]]
   * [[Set-up|getting-started#set-up]]
 * [[Data Source]]  
+  * [[Adding Data|data-source#adding-data]]
+  * [[Reloading Data|data-source#reloading-data]]
+  * [[Retrieving Data|data-source#retrieving-data]]
 * [[Delegate]]  
 
 **About**
