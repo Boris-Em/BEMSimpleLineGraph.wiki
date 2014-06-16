@@ -7,7 +7,7 @@ Here are the main guidelines that define the project:
 * Focused on one type of graph (line graphs)
 
 ###Work in Progress  
-This wiki is currently a work in progress. The final goal of this wiki is to provide useful, detailed, and easy-to-navigate documentation for the entire BEMSimpleLineGraph Project. When completed, *all* documentation will be available on this wiki and only essential documentation will be included in the `Readme.md` file. This will take a lot of work and time - so please bear with us as we write the documentation.
+This wiki is currently a work in progress. The final goal of this wiki is to provide useful, detailed, and easy-to-navigate documentation for the entire <b>BEMSimpleLineGraph</b> Project. When completed, *all* documentation will be available on this wiki and only essential documentation will be included in the `Readme.md` file. This will take a lot of work and time - so please bear with us as we write the documentation.
 
 ##Feature Overview
 
