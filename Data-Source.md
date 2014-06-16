@@ -6,7 +6,7 @@ To populate your graph with data, you will need to implement at least two of the
 > The master branch of the project doesn't use for `BEMSimpleLineGraphDataSource ` currently. This feature is supported on the feature branch. Please make sure to read the feature branch warning before working with it. On the master branch, all of the referenced methods are available on `BEMSimpleLineGraphDelegate`.  
 
 ###Number of Points on the Graph
-Implement this method to specify the number of points on your graph. BEMSimpleLineGraph will pass the graph of interest in the `graph` parameter. You will need to return an `NSInteger` which represents the number of points in the line graph. The line graph gets the value returned by this method from its data source and caches it.
+Implement this method to specify the number of points on your graph. <b>BEMSimpleLineGraph</b> will pass the graph of interest in the `graph` parameter. You will need to return an `NSInteger` which represents the number of points in the line graph. The line graph gets the value returned by this method from its data source and caches it.
 
     - (NSInteger)numberOfPointsInLineGraph:(BEMSimpleLineGraphView *)graph {
             return X; // Number of points in the graph.
@@ -23,7 +23,7 @@ Informs the position of each point on the Y-Axis at a given index. This method i
 
 <a name='reloading-data'/>
 ##Reloading Data
-Similar to a UITableView's `reloadData` method, BEMSimpleLineGraph has a `reloadGraph` method. Call this method to reload all the data that is used to construct the graph, including points, axis, index arrays, colors, alphas, and so on. Calling this method will cause the line graph to call `layoutSubviews` on itself. The line graph will also call all of its data source and delegate methods again (to get the updated data).
+Similar to a UITableView's `reloadData` method, <b>BEMSimpleLineGraph</b> has a `reloadGraph` method. Call this method to reload all the data that is used to construct the graph, including points, axis, index arrays, colors, alphas, and so on. Calling this method will cause the line graph to call `layoutSubviews` on itself. The line graph will also call all of its data source and delegate methods again (to get the updated data).
 
     - (void)anyMethodInYourOwnController {
         // Change graph properties
