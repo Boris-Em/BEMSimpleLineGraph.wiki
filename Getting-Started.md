@@ -13,7 +13,7 @@ The other way to install <b>BEMSimpleLineGraph</b>, is to drag and drop the *Cla
 
 <a name='Set-up'/>
 ##Set-up
-Setting up BEMSimpleLineGraph in your project is simple. If you're familiar with UITableView, then BEMSimpleLineGraph should be a breeze. Follow the steps below to get everything up and running.
+Setting up <b>BEMSimpleLineGraph</b> in your project is simple. If you're familiar with UITableView, then <b>BEMSimpleLineGraph</b> should be a breeze. Follow the steps below to get everything up and running.
 
  1. Import `"BEMSimpleLineGraphView.h"` to the header of your view controller:
 
