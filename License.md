@@ -1,3 +1,3 @@
 This project is licensed using the MIT License (MIT). For the full project license, see the [LICENSE](https://github.com/Boris-Em/BEMSimpleLineGraph/blob/master/LICENSE) file. 
 
-You are free to make changes and use this in either personal or commercial projects. Attribution is not required, but it is welcomed. A little "Thanks!" (or something to that affect) would be much appreciated. If you use BEMSimpleLineGraph in your app, please let us know.
+You are free to make changes and use this in either personal or commercial projects. Attribution is not required, but it is welcomed. A little "Thanks!" (or something to that affect) would be much appreciated. If you use <b>BEMSimpleLineGraph</b> in your app, please let us know.
