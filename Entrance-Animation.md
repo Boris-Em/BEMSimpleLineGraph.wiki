@@ -1,8 +1,5 @@
-The graph can be animated when first drawn thanks to the `animationGraphEntranceSpeed` property. It controls the speed of the entrance animation. It is an NSInteger which value should be between 0 and 10.
-
-A value of 0 will disable the animation. A value of 1 will make the animation very slow. A value of 10 or more will make it fast.
+The graph can be animated when drawn thanks to the `animationGraphEntranceSpeed` property. It is a CGFloat which value indicates the time in seconds of the entrance animation.  
+If its value is set to 0, the animation will be deactivated.  
+The default value of `animationGraphEntranceSpeed` is 1.5, meaning that the animation drawing the graph will last for 1.5 seconds.
 
 <p align="center"><img src="http://img819.imageshack.us/img819/4290/3vs.gif"/></p>
-  
-  
-This feature will be revisited in the v3.0 of <b>BEMSimpleLineGraph</b>. It will be way smoother and more customizable. The [feature branch](https://github.com/Boris-Em/BEMSimpleLineGraph/tree/feature) of the project already implements the new animation. Please make sure to read the [feature branch warning](https://github.com/Boris-Em/BEMSimpleLineGraph/tree/feature#feature-branch-warning) before working with it.
