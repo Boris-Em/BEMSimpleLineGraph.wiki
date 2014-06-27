@@ -13,7 +13,7 @@ The color of the bottom part of the graph (between the line and the X-axis).
     self.myGraph.colorBottom = [UIColor colorWithRed:0 green:122.0/255.0 blue:255/255 alpha:1]; // Default Value
 ***
 ###colorTop
-The color of the top part of the graph (between the line and the top of the view).
+The color of the top part of the graph (between the line and the top of the graph view).
 #####Declaration
     @property (strong, nonatomic) UIColor *colorTop;
 #####Usage
