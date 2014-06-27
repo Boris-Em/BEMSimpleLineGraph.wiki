@@ -24,3 +24,6 @@
 * [[Advanced Calculations]]
 * [[Graph Snapshots]]
 * [[Bézier Curves]]
+
+**miscellaneous**
+* [[Properties]]
