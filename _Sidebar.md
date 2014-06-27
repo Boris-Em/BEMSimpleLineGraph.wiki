@@ -25,5 +25,5 @@
 * [[Graph Snapshots]]
 * [[Bézier Curves]]
 
-**miscellaneous**
+**Miscellaneous**
 * [[Properties]]
