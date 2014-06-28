@@ -70,5 +70,5 @@ The size of the circles that represent each point.
 #####Declaration
     @property (nonatomic) CGFloat sizePoint;
 #####Usage & Default Value
-    self.myGraph.sizePoint = 10.0;;
+    self.myGraph.sizePoint = 10.0;
 ***
