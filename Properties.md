@@ -2,7 +2,7 @@ All of the public properties available on <b>BEMSimpleLineGraph</b> are document
 
 ##Customization
 The following properties are here to customize the appearance of the graph (colors, alphas, etc.).  
-<p align="center"><img src="http://s13.postimg.org/gfw5zol6v/Properties_Custom.png"/></p>
+<p align="center"><img src="http://s14.postimg.org/6klq7tafl/Properties_Custom.png"/></p>
 ***
 ###colorBottom
 The color of the bottom part of the graph (between the line and the X-axis).
