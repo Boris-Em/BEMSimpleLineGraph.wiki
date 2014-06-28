@@ -3,6 +3,7 @@ All of the public properties available on <b>BEMSimpleLineGraph</b> are document
   * [Top part of the graph](#colortop)
   * [Line](#colorline)
   * [Bottom part of the graph](#colorbottom)
+  * [Points](#colorpoint)
 
 ##Customization
 The following properties are here to customize the appearance of the graph (colors, alphas, etc.).  
@@ -56,4 +57,18 @@ The alpha of the bottom part of the graph (between the line and the X-axis).
     @property (nonatomic) CGFloat alphaBottom;
 #####Usage & Default Value
     self.myGraph.alphaBottom = 1.0;
+***
+###colorPoint
+The color of the circles that represent each point.
+#####Declaration
+    @property (strong, nonatomic) UIColor *colorPoint;
+#####Usage & Default Value
+    self.myGraph.colorPoint = [UIColor whiteColor];
+***
+###sizePoint
+The size of the circles that represent each point.
+#####Declaration
+    @property (nonatomic) CGFloat sizePoint;
+#####Usage & Default Value
+    self.myGraph.sizePoint = 10.0;;
 ***
