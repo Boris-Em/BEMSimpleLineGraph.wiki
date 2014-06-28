@@ -1,9 +1,10 @@
 All of the public properties available on <b>BEMSimpleLineGraph</b> are documented on this page as well as their declaration and usage. The properties default values are indicated in the usage example.
 * [**Customization**](#customization)
   * [Top part of the graph](#colortop)
-  * [Line](#colorline)
+  * [Line of the graph](#colorline)
   * [Bottom part of the graph](#colorbottom)
   * [Points](#colorpoint)
+  * [Axis labels](#colorxaxislabel)
 
 ##Customization
 The following properties are here to customize the appearance of the graph (colors, alphas, etc.).  
@@ -71,4 +72,18 @@ The size of the circles that represent each point.
     @property (nonatomic) CGFloat sizePoint;
 #####Usage & Default Value
     self.myGraph.sizePoint = 10.0;
+***
+###colorXaxisLabel
+The color of the label's text displayed on the X-Axis.
+#####Declaration
+    @property (strong, nonatomic) UIColor *colorXaxisLabel;
+#####Usage & Default Value
+    self.myGraph.colorXaxisLabel = [UIColor blackColor];
+***
+###colorYaxisLabel
+The color of the label's text displayed on the Y-Axis.
+#####Declaration
+    @property (strong, nonatomic) UIColor *colorYaxisLabel;
+#####Usage & Default Value
+    self.myGraph.colorYaxisLabel = [UIColor blackColor];
 ***
