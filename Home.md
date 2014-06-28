@@ -11,8 +11,7 @@ This wiki is currently a work in progress. The final goal of this wiki is to pro
 
 ##Feature Overview
 
-###[[Axis Labels]]
-(Pretty picture coming soon, for now just click on the link)
+<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Axis-Labels"><img src="http://s27.postimg.org/oknffru5v/Axis_labels.png"></a></p>
 ***
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Bézier-Curves"><img src="http://s7.postimg.org/xz6qqo4vf/Bezier_Curves.gif"></a></p>
 ***
