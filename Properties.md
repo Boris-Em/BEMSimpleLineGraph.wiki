@@ -1,8 +1,8 @@
 All of the public properties available on <b>BEMSimpleLineGraph</b> are documented on this page as well as their declaration and usage. The properties default values are indicated in the usage example.
-* [**Customization**](#Customization)
-  * [Top part of the graph](#colorTop)
-  * [Line](#colorLine)
-  * [Bottom part of the graph](#colorBottom)
+* [**Customization**](#customization)
+  * [Top part of the graph](#colortop)
+  * [Line](#colorline)
+  * [Bottom part of the graph](#colorbottom)
 
 ##Customization
 The following properties are here to customize the appearance of the graph (colors, alphas, etc.).  
