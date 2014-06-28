@@ -2,4 +2,4 @@ The graph can be animated when drawn thanks to the `animationGraphEntranceSpeed`
 If its value is set to 0, the animation will be deactivated.  
 The default value of `animationGraphEntranceSpeed` is 1.5, meaning that the animation drawing the graph will last for 1.5 seconds.
 
-<p align="center"><img src="http://img819.imageshack.us/img819/4290/3vs.gif"/></p>
+<p align="center"><img src="http://s24.postimg.org/6ezok4eud/Anim.gif"/></p>
