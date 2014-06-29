@@ -19,9 +19,9 @@ Setting up <b>BEMSimpleLineGraph</b> in your project is simple. If you're famili
 
          #import "BEMSimpleLineGraphView.h"
 
- 2. Implement the `BEMSimpleLineGraphDelegate` to the same view controller:
+ 2. Implement the `BEMSimpleLineGraphDelegate` and the `BEMSimpleLineGraphDataSource` to the same view controller:
 
-         @interface YourViewController : UIViewController <BEMSimpleLineGraphDelegate>
+         @interface YourViewController : UIViewController <BEMSimpleLineGraphDelegate, BEMSimpleLineGraphDataSource>
 
  3.  BEMSimpleLineGraphView can be initialized in one of two ways. You can either add it directly to your interface (storyboard file) OR through code. Both ways provide the same initialization, just different ways to do the same thing. Use the method that makes sense for your app or project.
 
@@ -29,13 +29,14 @@ Setting up <b>BEMSimpleLineGraph</b> in your project is simple. If you're famili
      1 - Add a UIView to your UIViewController  
      2 - Change the class type of the UIView to `BEMSimpleLineGraphView`  
      3 - Link the view to your code using an `IBOutlet`. You can set the property to `weak` and `nonatomic`.  
-     4 - Select the Connect the `BEMSimpleLineGraphView` in your interface. Connect the delegate property to your ViewController.  
+     4 - Select the Connect the `BEMSimpleLineGraphView` in your interface. Connect the delegate and dataSource properties to your ViewController.  
 
      **Code Initialization**  
      Just add the following code to your implementation (usually the `viewDidLoad` method).
 
          BEMSimpleLineGraphView *myGraph = [[BEMSimpleLineGraphView alloc] initWithFrame:CGRectMake(0, 0, 320, 200)];
          myGraph.delegate = self;
+         myGraph.dataSource = self;
          [self.view addSubview:myGraph];
 
  4. Implement the two required methods: `numberOfPointsInLineGraph:` and `lineGraph:valueForPointAtIndex:`:
