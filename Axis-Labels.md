@@ -1,4 +1,4 @@
-<b>BEMSimpleLineGraph</b> offers an easy way to include labels along the graph's axis.
+<b>BEMSimpleLineGraph</b> offers easy ways to include labels along the graph's axis.
 
 <a name='X-Axis'/>
 #X-Axis
