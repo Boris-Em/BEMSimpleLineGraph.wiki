@@ -1,11 +1,15 @@
 In addition to recording and displaying data, <b>BEMSimpleLineGraph</b> can also perform advanced calculations with your data. All calculation methods are available publicly and begin with "calculate". 
 Here is the full list of the available calculations:  
 
-| Calculation   	| Method                        	| Description 	|
+| Calculation   	| Method                                | Description 	|
 |:--------------------:	|:-------------------------------:	|:--------------------------------:	|
 |       Average        	|`calculatePointValueAverage`         	|Calculates the average (mean) of all points on the line graph.|
-|     Xcode 5.1.1      	|          Xcode 5.1.1            	|           Xcode 5.0.1            	|
-|      LLVM 5.0        	|             LLVM 5.0            	|             LLVM 5.0             	|
+|     Sum       	|`calculatePointValueSum`            	|Calculates the sum of all points on the line graph.|
+|Median         	|`calculatePointValueMedian`           	|Calculates the median of all points on the line graph.|
+|Mode           	|`calculatePointValueMode`           	|Calculates the mode of all points on the line graph.|
+|Standard deviation    	|`calculateLineGraphStandardDeviation`  |Calculates the standard deviation of all points on the line graph.|
+|Minimum         	|`calculateMinimumPointValue`           |Calculates the minimum value of all points on the line graph.|
+|Maximum           	|`calculateMaximumPointValue`           |Calculates the maximum value of all points on the line graph.|
 
 * <b>Average:</b> `calculatePointValueAverage`
 
