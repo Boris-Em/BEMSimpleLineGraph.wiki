@@ -10,31 +10,3 @@ Here is the full list of the available calculations:
 |Standard deviation    	|`calculateLineGraphStandardDeviation`  |Calculates the standard deviation of all points on the line graph.|
 |Minimum         	|`calculateMinimumPointValue`           |Calculates the minimum value of all points on the line graph.|
 |Maximum           	|`calculateMaximumPointValue`           |Calculates the maximum value of all points on the line graph.|
-
-* <b>Average:</b> `calculatePointValueAverage`
-
-Calculates the average (mean) of all points on the line graph.
-
-* <b>Sum:</b> `calculatePointValueSum`
-
-Calculates the sum of all points on the line graph.
-
-* <b>Median:</b> `calculatePointValueMedian`
-
-Calculates the median of all points on the line graph.
-
-* <b>Mode:</b> `calculatePointValueMode`
-
-Calculates the mode of all points on the line graph.
-
-* <b>Standard deviation:</b> `calculateLineGraphStandardDeviation`
-
-Calculates the standard deviation of all points on the line graph.
-
-* <b>Minimum:</b> `calculateMinimumPointValue`
-
-Calculates the minimum value of all points on the line graph.
-
-* <b>Maximum:</b> `calculateMaximumPointValue`
-
-Calculates the maximum value of all points on the line graph.
