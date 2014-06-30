@@ -2,5 +2,6 @@
 
 <b>BEMSimpleLineGraph</b> can be drawn with curved lines instead of directly connecting the dots with straight lines.  
 To do so, set the property `enableBezierCurve` to YES. 
-
-	self.myGraph.enableBezierCurve = YES;
+```Objective-C
+self.myGraph.enableBezierCurve = YES;
+```
