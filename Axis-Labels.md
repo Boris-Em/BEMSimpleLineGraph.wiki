@@ -4,7 +4,7 @@
 #X-Axis
 To add labels along the X-Axis, simply implement the following method: 
 `lineGraph:labelOnXAxisForIndex:`.  
-The text to be displayed for each UILabel on the X-Axis at a given index. It should return as many strings as the number of points on the graph.
+It should return the text to be displayed for each UILabel on the X-Axis at a given index. The number of points on the graph and the number of strings returned should be the same.
 ```Objective-C
 - (NSString *)lineGraph:(BEMSimpleLineGraphView *)graph labelOnXAxisForIndex:(NSInteger)index {
     return …;
