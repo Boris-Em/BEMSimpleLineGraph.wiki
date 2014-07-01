@@ -6,6 +6,7 @@ All of the public properties available on <b>BEMSimpleLineGraph</b> are document
   * [Points](#colorpoint)
   * [Axis labels](#colorxaxislabel)
   * [Touch Input Line](#colortouchinputline)
+  * [Popup label](#colorbackgroundpopuplabel)
 
 ##Customization
 The following properties are here to customize the appearance of the graph (colors, alphas, etc.).  
@@ -163,5 +164,16 @@ The width of the line that appears when the user touches the graph.
 #####Usage & Default Value
 ```Objective-C
 self.myGraph.widthTouchInputLine = 1.0;
+```
+***
+###colorBackgroundPopUplabel
+The color of the pop up label's background displayed when the user touches the graph.
+#####Declaration
+```Objective-C
+@property (strong, nonatomic) UIColor *colorBackgroundPopUplabel;
+```
+#####Usage & Default Value
+```Objective-C
+self.myGraph.colorBackgroundPopUplabel = [UIColor whiteColor];
 ```
 ***
