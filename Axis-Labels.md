@@ -11,7 +11,7 @@ It should return the text to be displayed for each UILabel on the X-Axis at a gi
 }
 ```
 ###Gaps between labels
-When only implementing `lineGraph:labelOnXAxisForIndex:`, the labels might overlap. Thankfully, <b>BEMSimpleLineGraph</b> offers different way to prevent this:
+When only implementing `lineGraph:labelOnXAxisForIndex:`, the labels might overlap. Thankfully, <b>BEMSimpleLineGraph</b> offers different ways to prevent this from happening:
 * <b>Using a modulo operation</b>  
 <i>Click [here](http://en.wikipedia.org/wiki/Modulo_operation) to learn more about modulo operations.</i>  
 This is probably the easiest way to skip some labels in order to avoid overlaps.  
