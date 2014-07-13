@@ -1,4 +1,4 @@
-It is possible for the graph to be animated when drawn.
+Graphs with <b>BEMSimpleLineGraph</b> are drawn with an animation by default.
 
 <p align="center"><img src="http://s24.postimg.org/6ezok4eud/Anim.gif"/></p>
 
