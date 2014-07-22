@@ -15,7 +15,12 @@
   * [[Adding Data|data-source#adding-data]]
   * [[Reloading Data|data-source#reloading-data]]
   * [[Retrieving Data|data-source#retrieving-data]]
-* [[Delegate]]
+* [[Delegate]]  
+  * [[Graph Events|delegate#graph-events]]  
+  * [[Popups|delegate#popups]]  
+  * [[Touch Events|delegate#touch-events]]  
+  * [[X Axis|delegate#x-axis]]  
+  * [[Y Axis|delegate#y-axis]]  
 
 **Features**
 * [[Axis Labels]]
