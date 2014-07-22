@@ -1,3 +1,5 @@
+Similar to a UITableView, BEMSimpleLineGraph uses a data source to generate a line graph. You must setup a data source and implement the required methods to populate your graph with data. Please refer to [Getting Started - Setup](https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Getting-Started#set-up) for instructions on setting-up your data source.
+
 <a name='adding-data'/>
 ##Adding Data
 To populate your graph with data, you will need to implement at least two of the three available `BEMSimpleLineGraphDataSource` methods. The graph's data source (`BEMSimpleLineGraphDataSource`) is used to populate the graph with data. It works similar to some of Apple's UIKit objects. If you have ever used a `UITableView` or a `UICollectionView`, then this should be very straightforward, familiar, and flexible.
