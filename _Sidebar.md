@@ -23,6 +23,7 @@
   * [[Y-Axis|axis-labels#Y-Axis]]
 * [[Customization]]
 * [[Entrance Animation]]
+* [[Interactive Graph]]
 * [[Advanced Calculations]]
 * [[Graph Snapshots]]
 * [[Bézier Curves]]
