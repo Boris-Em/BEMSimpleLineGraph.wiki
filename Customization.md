@@ -1,16 +1,14 @@
-All of the public properties available on <b>BEMSimpleLineGraph</b> are documented on this page as well as their declaration and usage. The properties default values are indicated in the usage example.
-* [**Customization**](#customization)
-  * [Top part of the graph](#colortop)
-  * [Line of the graph](#colorline)
-  * [Bottom part of the graph](#colorbottom)
-  * [Points](#colorpoint)
-  * [Axis labels](#colorxaxislabel)
-  * [Touch Input Line](#colortouchinputline)
-  * [Popup label](#colorbackgroundpopuplabel)
+The following properties are here to customize the appearance of the graph (colors, alphas, etc.).    
+* [Top part of the graph](#colortop)
+* [Line of the graph](#colorline)
+* [Bottom part of the graph](#colorbottom)
+* [Points](#colorpoint)
+* [Axis labels](#colorxaxislabel)
+* [Touch Input Line](#colortouchinputline)
+* [Popup label](#colorbackgroundpopuplabel)
 
-##Customization
-The following properties are here to customize the appearance of the graph (colors, alphas, etc.).  
 <p align="center"><img src="http://s14.postimg.org/6klq7tafl/Properties_Custom.png"/></p>
+
 ***
 ###colorTop
 The color of the top part of the graph (between the line and the top of the graph view).
