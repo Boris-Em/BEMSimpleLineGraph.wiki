@@ -1,11 +1,11 @@
 Similar to a UITableView, BEMSimpleLineGraph uses a data source to generate a line graph. You must setup a data source and implement the required methods to populate your graph with data. Please refer to [Getting Started - Setup](https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Getting-Started#set-up) for instructions on setting-up your data source.
 
+> PRE-RELEASE DOCUMENTATION  
+> The master branch of the project doesn't use for `BEMSimpleLineGraphDataSource ` currently. This feature is supported on the feature branch. Please make sure to read the feature branch warning before working with it. On the master branch, all of the referenced methods are available on `BEMSimpleLineGraphDelegate`. 
+
 <a name='adding-data'/>
 ##Adding Data
-To populate your graph with data, you will need to implement at least two of the three available `BEMSimpleLineGraphDataSource` methods. The graph's data source (`BEMSimpleLineGraphDataSource`) is used to populate the graph with data. It works similar to some of Apple's UIKit objects. If you have ever used a `UITableView` or a `UICollectionView`, then this should be very straightforward, familiar, and flexible.
-
-> PRE-RELEASE DOCUMENTATION  
-> The master branch of the project doesn't use for `BEMSimpleLineGraphDataSource ` currently. This feature is supported on the feature branch. Please make sure to read the feature branch warning before working with it. On the master branch, all of the referenced methods are available on `BEMSimpleLineGraphDelegate`.  
+To populate your graph with data, you will need to implement at least two of the three available `BEMSimpleLineGraphDataSource` methods. The graph's data source (`BEMSimpleLineGraphDataSource`) is used to populate the graph with data. It works similar to some of Apple's UIKit objects. If you have ever used a `UITableView` or a `UICollectionView`, then this should be very straightforward, familiar, and flexible. 
 
 ###Number of Points on the Graph
 Implement this method to specify the number of points on your graph. <b>BEMSimpleLineGraph</b> will pass the graph of interest in the `graph` parameter. You will need to return an `NSInteger` which represents the number of points in the line graph. The line graph gets the value returned by this method from its data source and caches it.
