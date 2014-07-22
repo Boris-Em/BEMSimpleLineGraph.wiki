@@ -21,7 +21,7 @@
 * [[Axis Labels]]
   * [[X-Axis|axis-labels#X-Axis]]
   * [[Y-Axis|axis-labels#Y-Axis]]
-* [[Properties and Customization|properties]]
+* [[Customization]]
 * [[Entrance Animation]]
 * [[Advanced Calculations]]
 * [[Graph Snapshots]]
