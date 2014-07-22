@@ -1,3 +1,11 @@
+**About**
+* [[Overview]]
+* [[Requirements]]
+* [[License]]
+* [[Sample App]]
+* [[Support]]
+* [[Roadmap]]
+
 **Essentials**
 * [[Home]]
 * [[Getting Started]]
@@ -7,14 +15,7 @@
   * [[Adding Data|data-source#adding-data]]
   * [[Reloading Data|data-source#reloading-data]]
   * [[Retrieving Data|data-source#retrieving-data]]
-* [[Delegate]]  
-
-**About**
-* [[Overview]]
-* [[Requirements]]
-* [[License]]
-* [[Sample App]]
-* [[Support]]
+* [[Delegate]]
 
 **Features**
 * [[Axis Labels]]
