@@ -18,7 +18,7 @@ Describes the roadmap for BEMSimpleLineGraph. Take a look at the roadmap here be
 
 ## Milestone 4.0
 
-> ETA: Middle of 2015
+> ETA: Middle of 2015 (Could be sooner with *your* help)
 
 - Multiple lines on one graph
 - Average and Trend lines
@@ -28,7 +28,7 @@ Describes the roadmap for BEMSimpleLineGraph. Take a look at the roadmap here be
 
 ## Milestone X
 
-> ETA: Late 2015 to Early 2016
+> ETA: Late 2015 to Early 2016 (Could be sooner with *your* help)
 
 - Native Swift Implementation
 - Mac OS X Support
