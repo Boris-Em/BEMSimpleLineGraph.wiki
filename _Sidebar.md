@@ -20,11 +20,8 @@
 * [[Axis Labels]]
   * [[X-Axis|axis-labels#X-Axis]]
   * [[Y-Axis|axis-labels#Y-Axis]]
+* [[Properties and Customization|properties]]
 * [[Entrance Animation]]
 * [[Advanced Calculations]]
 * [[Graph Snapshots]]
 * [[Bézier Curves]]
-
-**Miscellaneous**
-* [[Properties]]
-  * [[Customization|properties#customization]]
