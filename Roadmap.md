@@ -1,6 +1,9 @@
 Describes the roadmap for BEMSimpleLineGraph. Take a look at the roadmap here before submitting an issue / feature request.
 
 ## Milestone 3.0
+
+> ETA: August 2014
+
 - Separated the delegate into a delegate and a data source. This provides additional flexibility and brings BEMSimpleLineGraph even closer to UITableView and UICollectionView.
 - Draw line graph using UIBezierPaths instead of multiple UIViews for performance and memory usage improvements. 
 - Add labels and scaling features for the Y-Axis  
@@ -14,6 +17,9 @@ Describes the roadmap for BEMSimpleLineGraph. Take a look at the roadmap here be
 - Resolve issues on the 3.0 Milestone
 
 ## Milestone 4.0
+
+> ETA: Middle of 2015
+
 - Multiple lines on one graph
 - Average and Trend lines
 - Partially filled X-Axis
@@ -21,6 +27,9 @@ Describes the roadmap for BEMSimpleLineGraph. Take a look at the roadmap here be
 - Resolve issues on the 4.0 Milestone
 
 ## Milestone X
+
+> ETA: Late 2015 to Early 2016
+
 - Native Swift Implementation
 - Mac OS X Support
 - Scrolling Graph View
