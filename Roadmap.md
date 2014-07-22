@@ -1,0 +1,1 @@
+Describes the roadmap for BEMSimpleLineGraph. Take a look at the roadmap here before submitting an issue / feature request. Details coming soon.
