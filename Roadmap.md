@@ -1,4 +1,4 @@
-Describes the roadmap for BEMSimpleLineGraph. Take a look at the roadmap here before submitting an issue / feature request.
+Describes the roadmap for <b>BEMSimpleLineGraph</b>. Take a look at the roadmap here before submitting an issue / feature request.
 
 ## Milestone 3.0
 
@@ -35,4 +35,4 @@ Describes the roadmap for BEMSimpleLineGraph. Take a look at the roadmap here be
 - Scrolling Graph View
 
 ## Beyond
-Have an idea that isn't listed here and meets the project guidelines / criteria? Great! Submit an issue and let us know about it. We'll be happy to discuss it and possibly implement it. Even better, if you know how to develop it, implement it on your own fork and then submit a pull request. Take a look at the Contributing.md document for detailed information on how to contribute.
+Have an idea that isn't listed here and meets the project guidelines / criteria? Great! Submit an issue and let us know about it. We'll be happy to discuss it and possibly implement it. Even better, if you know how to develop it, implement it on your own fork and then submit a pull request. Take a look at the [Contributing.md](https://github.com/Boris-Em/BEMSimpleLineGraph/blob/feature/CONTRIBUTING.md) document for detailed information on how to contribute.
