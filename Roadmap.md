@@ -18,7 +18,7 @@ Describes the roadmap for <b>BEMSimpleLineGraph</b>. Take a look at the roadmap 
 
 ## Milestone 4.0
 
-> ETA: Middle of 2015 (Could be sooner with *your* help)
+> ETA: 2015 (Could be sooner with *your* help)
 
 - Multiple lines on one graph
 - Average and Trend lines
