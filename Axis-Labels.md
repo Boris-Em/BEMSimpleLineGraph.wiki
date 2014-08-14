@@ -1,6 +1,9 @@
 <p align = center><img src="http://s27.postimg.org/vekl5wir7/BEMSimple_Line_Graph_Labels.png"></p>
 <p align = center><b>BEMSimpleLineGraph</b> offers easy ways to include labels along the graph's axis.</p>
 <a name='X-Axis'/>
+
+***
+
 #X-Axis
 To add labels along the X-Axis, simply implement the following method: 
 `lineGraph:labelOnXAxisForIndex:`.  
@@ -47,6 +50,9 @@ The property `colorXaxisLabel` controls the color of the text of the UILabels on
 ```Objective-C
 @property (strong, nonatomic) UIColor *colorXaxisLabel;
 ```
+
+***
+
 <a name='Y-Axis'/>
 #Y-Axis
 To add labels along the Y-Axis, simply set the BOOL property `enableYAxisLabel` to YES.
