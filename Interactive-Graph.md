@@ -21,7 +21,7 @@ To do so, first toggle the `enableTouchReport` property:
 self.myGraph.enableTouchReport = YES;
 ```
 
-Next, implement the two following methods: `lineGraph:didTouchGraphWithClosestIndex` and `lineGraph:didReleaseTouchFromGraphWithClosestIndex:`.
+Next, implement the two following methods: `lineGraph:didTouchGraphWithClosestIndex` & `lineGraph:didReleaseTouchFromGraphWithClosestIndex:`.
 
 1. The `lineGraph:didTouchGraphWithClosestIndex` method gets called when the user touches the graph. The parameter `index` is the closest index (X-Axis) from the user's finger position.
 ```Objective-C
