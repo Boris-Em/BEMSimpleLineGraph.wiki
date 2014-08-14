@@ -10,7 +10,7 @@ It should return the text to be displayed for each UILabel on the X-Axis at a gi
     return …;
 }
 ```
-###Gaps between labels
+###Gaps Between Labels
 When only implementing `lineGraph:labelOnXAxisForIndex:`, the labels might overlap. Thankfully, <b>BEMSimpleLineGraph</b> offers different ways to prevent this from happening:
 * <b>Using a modulo operation</b>  
 <i>Click [here](http://en.wikipedia.org/wiki/Modulo_operation) to learn more about modulo operations.</i>  
@@ -43,10 +43,28 @@ self.myGraph.removeOverlappingLabelsOnAxis = YES;
 ```
 
 ###X-Axis Label Color
-The property `colorXaxisLabel` controls the color of the text of the UILabels on the X-Axis:
-
-	@property (strong, nonatomic) UIColor *colorXaxisLabel;
-
+The property `colorXaxisLabel` controls the color of the text of the UILabels on the X-Axis. It's default value is `blackColor`.
+```Objective-C
+@property (strong, nonatomic) UIColor *colorXaxisLabel;
+```
 <a name='Y-Axis'/>
 #Y-Axis
-The [master branch](https://github.com/Boris-Em/BEMSimpleLineGraph) of the project doesn't support labels on the Y-axis for now. It is expected to be supported with the release of the v3.0. However, this feature is supported on the [feature branch](https://github.com/Boris-Em/BEMSimpleLineGraph/tree/feature). Please make sure to read the [feature branch warning](https://github.com/Boris-Em/BEMSimpleLineGraph/tree/feature#feature-branch-warning) before working with it.
+To add labels along the Y-Axis, simply set the BOOL property `enableYAxisLabel` to YES.
+```Objective-C
+self.myGraph.enableYAxisLabel = YES
+```
+By default, three labels will be displayed: the maximum value, the minimum value and the average value.
+
+###Displaying More Labels On the Y-Axis
+The method `numberOfYAxisLabelsOnLineGraph:`is here to display more labels on the Y-Axis. It is only called if the property `autoScaleYAxis` is set to NO. It places the labels evenly along the Y-Axis.
+```Objective-C
+- (NSInteger)numberOfYAxisLabelsOnLineGraph:(BEMSimpleLineGraphView *)graph {
+    return 3;
+}
+```
+
+###Y-Axis Label Color
+The property `colorYaxisLabel` controls the color of the text of the UILabels on the Y-Axis. It's default value is `blackColor`.
+```Objective-C
+@property (strong, nonatomic) UIColor *colorXaxisLabel;
+```
