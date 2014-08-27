@@ -131,6 +131,50 @@ The color of the label's text displayed on the Y-Axis.
 self.myGraph.colorYaxisLabel = [UIColor blackColor];
 ```
 ***
+###colorBackgroundXaxis
+The color of the X-Axis' background.
+#####Declaration
+```Objective-C
+@property (strong, nonatomic) UIColor *colorBackgroundXaxis;
+```
+#####Usage & Default Value
+```Objective-C
+self.myGraph.colorBackgroundXaxis = nil;
+```
+***
+###colorBackgroundYaxis
+The color of the Y-Axis' background.
+#####Declaration
+```Objective-C
+@property (strong, nonatomic) UIColor *colorBackgroundYaxis;
+```
+#####Usage & Default Value
+```Objective-C
+self.myGraph.colorBackgroundYaxis = nil;
+```
+***
+###alphaBackgroundXaxis
+The alpha of the X-Axis' background.
+#####Declaration
+```Objective-C
+@property (strong, nonatomic) UIColor *alphaBackgroundXaxis;
+```
+#####Usage & Default Value
+```Objective-C
+self.myGraph.alphaBackgroundXaxis = 1.0;
+```
+***
+###alphaBackgroundYaxis
+The alpha of the Y-Axis' background.
+#####Declaration
+```Objective-C
+@property (strong, nonatomic) UIColor *alphaBackgroundYaxis;
+```
+#####Usage & Default Value
+```Objective-C
+self.myGraph.alphaBackgroundYaxis = 1.0;
+```
+***
 ###colorTouchInputLine
 The color of the line that appears when the user touches the graph.
 #####Declaration
