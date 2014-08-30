@@ -1,20 +1,24 @@
-<b>BEMSimpleLineGraph</b> can react to the user touching the graph by two different ways: **Popup Reporting** and **Touch Reporting**.
+<b>BEMSimpleLineGraph</b> can react to the user touching the graph by two different ways:  
+- **Popup Reporting**
+- **Touch Reporting**
 
 <p align="center"><img src="http://s21.postimg.org/3lkbvgp53/GIF_Touch_Report.gif"/></p>
-<p align="center"> On this example, both Popup Reporting and Touch Reporting are activated. </p>
+<p align="center"> On the above example, both Popup Reporting and Touch Reporting are activated. </p>
 
 ***
 
-**Popup Reporting**  
+##Popup Reporting  
 When the user touches and drags his finger along the graph, a popup label will appear on top of the closest dot from the user's finger. The label will display the value of the point.  
 To enable Popup Reporting, simply set the BOOL property `enablePopUpReport` to YES.
 ```Objective-C
 self.myGraph.enablePopUpReport = YES;
 ```
 
+<i>If the property `alwaysDisplayPopUpLabels` is set to YES, all of the popup up labels will always be visible (defaults to NO).<i>
+
 ***
 
-**Touch Reporting**  
+##Touch Reporting  
 When the user touches and drags his finger along the graph, it's possible to retrive the value of the closest point.  
 To do so, first toggle the `enableTouchReport` property:
 ```Objective-C
