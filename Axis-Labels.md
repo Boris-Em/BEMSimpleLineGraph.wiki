@@ -47,6 +47,14 @@ The property `colorXaxisLabel` controls the color of the text of the UILabels on
 @property (strong, nonatomic) UIColor *colorXaxisLabel;
 ```
 
+###X-Axis Background Color/Alpha
+The properties `colorBackgroundXaxis` & `alphaBackgroundXaxis` control the color and alpha of the X-Axis background.
+```Objective-C
+@property (strong, nonatomic) UIColor *colorBackgroundXaxis;
+
+@property (strong, nonatomic) UIColor *alphaBackgroundXaxis;
+```
+
 ***
 
 <a name='Y-Axis'/>
@@ -69,4 +77,12 @@ The method `numberOfYAxisLabelsOnLineGraph:`is here to display more labels on th
 The property `colorYaxisLabel` controls the color of the text of the UILabels on the Y-Axis. It's default value is `blackColor`.
 ```Objective-C
 @property (strong, nonatomic) UIColor *colorXaxisLabel;
+```
+
+###Y-Axis Background Color/Alpha
+The properties `colorBackgroundYaxis` & `alphaBackgroundYaxis` control the color and alpha of the Y-Axis background.
+```Objective-C
+@property (strong, nonatomic) UIColor *colorBackgroundYaxis;
+
+@property (strong, nonatomic) UIColor *alphaBackgroundYaxis;
 ```
