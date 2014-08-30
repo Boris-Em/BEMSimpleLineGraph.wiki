@@ -14,7 +14,7 @@ It should return the text to be displayed for each UILabel on the X-Axis at a gi
 }
 ```
 ###Gaps Between Labels
-When only implementing `lineGraph:labelOnXAxisForIndex:`, the labels might overlap. Thankfully, <b>BEMSimpleLineGraph</b> offers different ways to prevent this from happening:
+When only implementing `lineGraph:labelOnXAxisForIndex:`, too many labels might be displayed. Thankfully, <b>BEMSimpleLineGraph</b> offers different ways to control how many labels will be displayed:
 * <b>Using a modulo operation</b>  
 <i>Click [here](http://en.wikipedia.org/wiki/Modulo_operation) to learn more about modulo operations.</i>  
 This is probably the easiest way to skip some labels in order to avoid overlaps.  
@@ -36,14 +36,10 @@ In the following example, only every other label will be displayed:
 <p align="center"><img src="http://img838.imageshack.us/img838/9329/tz01.png"/></p>	
 
 <p align="center"> <i>On the left, <tt>numberOfGapsBetweenLabelsOnLineGraph:</tt> returns 0, in the middle it returns 1 and on the right it returns the number of points in the graph. </i></p>
+  
+**Note**  
+The overlapping labels on the X-Axis will automatically be removed if they overlap.
 
-* <b>Using the property `removeOverlappingLabelsOnAxis`</b>  
-If this property is set to YES, the overlapping labels on the axis will automatically be removed. It can be used as a "safety net" in combination of one of the previous way to skip labels.  
-Its default value is NO.
-
-```Objective-C
-self.myGraph.removeOverlappingLabelsOnAxis = YES;
-```
 
 ###X-Axis Label Color
 The property `colorXaxisLabel` controls the color of the text of the UILabels on the X-Axis. It's default value is `blackColor`.
