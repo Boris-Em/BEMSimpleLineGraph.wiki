@@ -1,8 +1,5 @@
 Similar to a UITableView, BEMSimpleLineGraph uses a delegate to change the graph's appearance and receive events. Unlike the data source, you are not required to implement a delegate. Please refer to [Getting Started - Setup](https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Getting-Started#set-up) for instructions on setting-up your delegate.
 
-> PRE-RELEASE DOCUMENTATION  
-> The master branch of the project may not use some of the documented features on this page, however they are supported on the feature branch. Please make sure to read the feature branch warning before working with it. 
-
 <a name='graph-events'/>
 ##Graph Events
 When the line graph starts or completes loading it will call one of the following delegate methods. You should not attempt to reload the graph's data source or change its layout while it is updating.
