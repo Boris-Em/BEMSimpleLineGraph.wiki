@@ -19,7 +19,7 @@ This wiki is currently a work in progress. The final goal of this wiki is to pro
 ***
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Advanced-Calculations"><img src="http://s2.postimg.org/x95asiba1/Calculation.png"></a></p>
 ***
-<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Graph-Snapshots"><img src="http://s16.postimg.org/tn6qqn1kl/Snapshots.png"></a></p>
+<p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Graph-Snapshots"><img src="http://s23.postimg.org/udz8gg1dn/Snapshots.png"></a></p>
 ***
 <p align = center><a href="default.asp"><img src="http://s2.postimg.org/fbbdx7xcp/Touch.gif"></a></p>
 ***
