@@ -40,9 +40,11 @@ In the following example, only every other label will be displayed:
 **Note**  
 The overlapping labels on the X-Axis will automatically be removed if they overlap.
 
+###Enable/disable X-Axis labels
+The property `enableXAxisLabel` controls if the labels on the X-Axis should be displayed or not. Its default value is `YES`.
 
 ###X-Axis Label Color
-The property `colorXaxisLabel` controls the color of the text of the UILabels on the X-Axis. It's default value is `blackColor`.
+The property `colorXaxisLabel` controls the color of the text of the UILabels on the X-Axis. Its default value is `blackColor`.
 ```Objective-C
 @property (strong, nonatomic) UIColor *colorXaxisLabel;
 ```
