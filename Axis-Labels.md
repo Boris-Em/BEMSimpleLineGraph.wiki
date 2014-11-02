@@ -71,7 +71,7 @@ self.myGraph.enableYAxisLabel = YES
 By default, three labels will be displayed: the maximum value, the minimum value and the average value.
 
 ###Displaying More Labels On the Y-Axis
-The method `numberOfYAxisLabelsOnLineGraph:`is here to display more labels on the Y-Axis. It places the labels evenly along the Y-Axis. If this method is not implemented, 3 labels will be displayed on the Y-Axis.
+The optional method `numberOfYAxisLabelsOnLineGraph:`is here to display more labels on the Y-Axis. It places the labels evenly along the Y-Axis. If this method is not implemented, 3 labels will be displayed on the Y-Axis.
 ```Objective-C
 - (NSInteger)numberOfYAxisLabelsOnLineGraph:(BEMSimpleLineGraphView *)graph {
     return 3;
