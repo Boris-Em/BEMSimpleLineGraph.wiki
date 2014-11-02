@@ -42,6 +42,9 @@ The overlapping labels on the X-Axis will automatically be removed if they overl
 
 ###Enable/disable X-Axis labels
 The property `enableXAxisLabel` controls if the labels on the X-Axis should be displayed or not. Its default value is `YES`.
+```Objective-C
+@property (nonatomic) BOOL enableXAxisLabel;
+```
 
 ###X-Axis Label Color
 The property `colorXaxisLabel` controls the color of the text of the UILabels on the X-Axis. Its default value is `blackColor`.
@@ -76,7 +79,7 @@ The method `numberOfYAxisLabelsOnLineGraph:`is here to display more labels on th
 ```
 
 ###Y-Axis Label Color
-The property `colorYaxisLabel` controls the color of the text of the UILabels on the Y-Axis. It's default value is `blackColor`.
+The property `colorYaxisLabel` controls the color of the text of the UILabels on the Y-Axis. Its default value is `blackColor`.
 ```Objective-C
 @property (strong, nonatomic) UIColor *colorXaxisLabel;
 ```
