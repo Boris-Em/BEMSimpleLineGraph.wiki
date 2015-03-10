@@ -12,10 +12,20 @@ This method is sent to the delegate when the graph begins loading. The graph wil
 }
 ```
 ###Graph Did Finish Loading
-This method is sent to the delegate when the graph finishes loading. The graph is considered finished loading when all drawing has been completed and the data source has been updated. Graph animations may still be taking place when this method is called.
+This method is sent to the delegate when the graph finishes loading. The graph is considered finished loading when all initial loading has been completed and the data source has been updated. Graph animations may still be taking place when this method is called.
 ```Objective-C
 - (void)lineGraphDidFinishLoading:(BEMSimpleLineGraphView *)graph {
     // Update interface after reloading the graph. Ensure the data source is synced-up.
+}
+```
+> **WARNING** 
+> Calling the `graphSnapshotImage` method before the graph finishes drawing and animating may result in a `nil` or partially rendered image of the graph. Please use `lineGraphDidFinishDrawing` to know when it is acceptable to use this API.
+
+###Graph Did Finish Drawing
+This method is sent to the delegate when the graph finishes drawing and animating. The entrance animation time is used to calculate when the graph has finished animating, laying out subviews, and drawing. It is acceptable to use the `graphSnapshotImage` API after this method is called.
+```Objective-C
+- (void) lineGraphDidFinishDrawing:(BEMSimpleLineGraphView *)graph {
+    // Update any interface elements that rely on a full rendered graph
 }
 ```
 ***
