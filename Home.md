@@ -6,9 +6,6 @@ Here are the main guidelines that define the project:
 * Interactive
 * Focused on one type of graph (line graphs)
 
-###Work in Progress  
-This wiki is currently a work in progress. The final goal of this wiki is to provide useful, detailed, and easy-to-navigate documentation for the entire <b>BEMSimpleLineGraph</b> Project. This will take a lot of work and time - so please bear with us as we write the documentation.
-
 ##Feature Overview
 
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Axis-Labels"><img src="http://s3.postimg.org/ub8vnbsdf/Axis_labels.png"></a></p>
