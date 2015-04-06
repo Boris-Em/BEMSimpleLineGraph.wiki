@@ -2,7 +2,7 @@ Describes the roadmap for <b>BEMSimpleLineGraph</b>. Take a look at the roadmap 
 
 ## Milestone  Watch
 
-> ETA: April 2015 (Could be sooner with *your* help)
+> COMPLETED
 
 - Static  Watch Views for Glances and Apps
   - A `BEMStaticLineGraph` should be quickly loaded in an extension and rendered on the  Watch as a `WKImage`
@@ -12,6 +12,7 @@ Describes the roadmap for <b>BEMSimpleLineGraph</b>. Take a look at the roadmap 
 
 > ETA: June 2015 (Coming along quickly, thanks to *your* help)
 
+- Bug fixes for X-Axis labels
 - Multiple lines on one graph
 - Average and Trend lines
 - Partially filled X-Axis
