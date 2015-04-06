@@ -1,4 +1,3 @@
-# Apps Using This Project
 Dozens of apps on the iOS App Store use BEMSimpleLineGraph. In fact, many have been featured by Apple as *Editor's Choices* and in the *New and Noteworthy* section.
 
 If your app uses BEMSimpleLineGraph, feel free to add it to this list so that other developers can see how it works in production apps. And please let us know! Send an email, tweet, or message on Gitter.
