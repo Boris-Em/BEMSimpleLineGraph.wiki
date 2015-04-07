@@ -22,5 +22,5 @@ FREE. **Best Apps For Runners**. Start runs quickly. Get moving and watch yourse
 FREE. **Best Apps For Runners**. Runtime is a simple run tracking app that takes advantage of the latest features in iOS 8, the iPhone 5s, and the iPhone 6. Use Runtime to track your route, time, speed, pace, and altitude everywhere you go for a run/walk/hike/jog/jaunt etc.
 
 ## Weather
-### [Weather Butler Animated](https://itunes.apple.com/us/app/runtime-simple-run-tracking/id718633921?mt=8&uo=4)
+### [Weather Butler Animated](https://itunes.apple.com/us/app/weather-butler-animated/id821692231?mt=8)
 $0.99. Weather info made simple and beautiful — a customizable reminder, beautiful animated weather info and additional clothing advice.
