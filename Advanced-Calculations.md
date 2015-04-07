@@ -2,7 +2,7 @@ In addition to recording and displaying data, <b>BEMSimpleLineGraph</b> can also
  
 | Calculation   	| Method                                | Description 	|
 |:--------------------:	|:-------------------------------:	|:--------------------------------:	|
-|       Average        	|`calculatePointValueAverage`         	|Calculates the average (mean) of all points on the line graph.|
+|       Average        	|`calculatePointValueAverage`         	|Calculates the average (mean) of all points on the line graph. See also: [[Average Lines]]|
 |     Sum       	|`calculatePointValueSum`            	|Calculates the sum of all points on the line graph.|
 |Median         	|`calculatePointValueMedian`           	|Calculates the median of all points on the line graph.|
 |Mode           	|`calculatePointValueMode`           	|Calculates the mode of all points on the line graph.|
