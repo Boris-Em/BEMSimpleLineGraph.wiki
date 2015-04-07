@@ -31,5 +31,6 @@
 * [[Entrance Animation]]
 * [[Touch Reporting (Interactive Graph)]]
 * [[Advanced Calculations]]
+* [[Average Lines]]
 * [[Graph Snapshots]]
 * [[Bézier Curves]]
