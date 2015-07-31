@@ -16,7 +16,7 @@ FREE. The Debt Now app displays the daily amount of the US National Debt for the
 
 ## Health & Fitness
 ### [Runr](https://itunes.apple.com/us/app/runr-gps-run-tracker/id658911937?mt=8)
-FREE. **Best Apps For Runners**. Start runs quickly. Get moving and watch yourself improve. Detailed run tracking helps you lose weight or stay fit. Train for nearby races, then make the commitment and register. Go for a run with Runr.
+FREE. **Amazing Apps for iPhone (TV Ad)**, **Best Apps For Runners**. Start runs quickly. Get moving and watch yourself improve. Detailed run tracking helps you lose weight or stay fit. Train for nearby races, then make the commitment and register. Go for a run with Runr.
 
 ### [Runtime](https://itunes.apple.com/us/app/runtime-simple-run-tracking/id718633921?mt=8&uo=4)
 FREE. **Best Apps For Runners**. Runtime is a simple run tracking app that takes advantage of the latest features in iOS 8, the iPhone 5s, and the iPhone 6. Use Runtime to track your route, time, speed, pace, and altitude everywhere you go for a run/walk/hike/jog/jaunt etc.
