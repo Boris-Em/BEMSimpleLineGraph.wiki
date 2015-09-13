@@ -2,7 +2,7 @@
 
 Dozens of apps on the iOS App Store use BEMSimpleLineGraph. In fact, many have been featured by Apple as *Editor's Choices* and in the *New and Noteworthy* section.
 
-If your app uses BEMSimpleLineGraph, feel free to add it to this list so that other developers can see how it works in production apps. And please let us know! Send an email, tweet, or message on Gitter.
+If your app uses BEMSimpleLineGraph, feel free to let us know and we'll add it to this list so that other developers can see how it works in production apps. Send an email, tweet, or message on Gitter!
 
 ## Finance
 ### [Portfolio](https://itunes.apple.com/us/app/portfolio-stock-tracker-brokerage/id974217998?mt=8)
@@ -13,6 +13,9 @@ $4.99. **Best New Apps**. Stacks is the only app in the App Store that lets you 
 
 ### [Debt Now](https://itunes.apple.com/us/app/us-debt-treasury/id903781928?mt=8&ign-mpt=uo%3D4#)
 FREE. The Debt Now app displays the daily amount of the US National Debt for the past 20 years. Also see the trending of the debt in an interactive chart. This data is updated each day as the Treasury publishes the new amount.
+
+### [Mr. Money](https://itunes.apple.com/us/app/mr.-money-personal-finance/id995752178)
+FREE. Mr. Money is a mint app to track your Incomes and Expenses, plan your Budget, control Debts, analyze cashflow, with bills/payments (scheduled transactions) support.
 
 ## Health & Fitness
 ### [Runr](https://itunes.apple.com/us/app/runr-gps-run-tracker/id658911937?mt=8)
