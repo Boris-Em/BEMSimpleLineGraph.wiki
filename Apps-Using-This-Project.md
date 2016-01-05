@@ -17,6 +17,9 @@ FREE. The Debt Now app displays the daily amount of the US National Debt for the
 ### [Mr. Money](https://itunes.apple.com/us/app/mr.-money-personal-finance/id995752178)
 FREE. Mr. Money is a mint app to track your Incomes and Expenses, plan your Budget, control Debts, analyze cashflow, with bills/payments (scheduled transactions) support.
 
+### [CostLog](https://itunes.apple.com/us/app/id965047409)
+FREE. "Where is all my cash going?!" ... Now you'll always know! ~ Life has a cost, discover yours today and forecast your own future from now on! ~ Completely free with no strings attached!
+
 ## Health & Fitness
 ### [Runr](https://itunes.apple.com/us/app/runr-gps-run-tracker/id658911937?mt=8)
 FREE. **Amazing Apps for iPhone (TV Ad)**, **Best Apps For Runners**. Start runs quickly. Get moving and watch yourself improve. Detailed run tracking helps you lose weight or stay fit. Train for nearby races, then make the commitment and register. Go for a run with Runr.
