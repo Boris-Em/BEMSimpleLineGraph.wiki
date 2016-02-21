@@ -30,7 +30,7 @@ Describes the roadmap for <b>BEMSimpleLineGraph</b>. Take a look at the roadmap 
 
 ## Milestone X
 
-> ETA: Late 2015 to Early 2016 (Could be sooner with *your* help)
+> ETA: Late 2016 (Could be sooner with *your* help)
 
 - Native Swift Implementation
 - Mac OS X Support
