@@ -1,10 +1,10 @@
 Describes the roadmap for <b>BEMSimpleLineGraph</b>. Take a look at the roadmap here before submitting an issue / feature request.
 
-## Milestone  Watch
+## Milestone  WATCH
 
 > COMPLETED
 
-- Static  Watch Views for Glances and Apps
+- Static graph  WATCH Views for Glances and Apps
   - A `BEMStaticLineGraph` should be quickly loaded in an extension and rendered on the  Watch as a `WKImage`
 
 
