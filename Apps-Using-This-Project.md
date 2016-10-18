@@ -30,3 +30,6 @@ FREE. **Best Apps For Runners**. Runtime is a simple run tracking app that takes
 ## Weather
 ### [Weather Butler Animated](https://itunes.apple.com/us/app/weather-butler-animated/id821692231?mt=8)
 $0.99. Weather info made simple and beautiful — a customizable reminder, beautiful animated weather info and additional clothing advice.
+
+###[FishHawk](https://itunes.apple.com/us/app/fishhawk/id474655362)  
+FREE. FishHawk is a location-based social network and utility for anglers. It allows users to share photos/videos and see what people are catching in their area. Integrated into the app is also other useful information related to fishing. The tides feature includes 7-day tides/solunar data for North America.
