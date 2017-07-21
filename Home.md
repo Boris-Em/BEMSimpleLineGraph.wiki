@@ -6,17 +6,34 @@ Here are the main guidelines that define the project:
 * Interactive
 * Focused on one type of graph (line graphs)
 
-##Feature Overview
+## Feature Overview
 
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Axis-Labels"><img src="http://s3.postimg.org/ub8vnbsdf/Axis_labels.png"></a></p>
+
+
 ***
+
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Bézier-Curves"><img src="http://s7.postimg.org/xz6qqo4vf/Bezier_Curves.gif"></a></p>
+
+
 ***
+
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Entrance-Animation"><img src="http://s27.postimg.org/48cpeql9v/Animation.gif"></a></p>
+
+
 ***
+
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Advanced-Calculations"><img src="http://s2.postimg.org/x95asiba1/Calculation.png"></a></p>
+
+
 ***
+
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Graph-Snapshots"><img src="http://s23.postimg.org/udz8gg1dn/Snapshots.png"></a></p>
+
+
 ***
+
 <p align = center><a href="https://github.com/Boris-Em/BEMSimpleLineGraph/wiki/Touch-Reporting-%28Interactive-Graph%29"><img src="http://s2.postimg.org/fbbdx7xcp/Touch.gif"></a></p>
+
+
 ***
