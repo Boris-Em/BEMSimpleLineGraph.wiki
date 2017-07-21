@@ -1,4 +1,4 @@
-You must have Xcode 5.0.1+ for use in any iOS Project, and use a minimum of iOS 6.0 as the deployment target. Automatic Reference Counting (ARC) must be enabled for <b>BEMSimpleLineGraph</b>, otherwise a compiler error will occur.
+Optimally, you should be using the latest version of Xcode for use in any iOS Project, and use a minimum of iOS 8.0 as the deployment target. Automatic Reference Counting (ARC) must be enabled for <b>BEMSimpleLineGraph</b>, otherwise a compiler error will occur. Other configurations may work, but have not been tested.
 
 Optimized for iOS 8.0, Objective-C Modules, and Interface Builder.
 
