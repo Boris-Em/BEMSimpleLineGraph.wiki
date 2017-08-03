@@ -12,7 +12,7 @@ The returned UIImage is the size of the graph view's frame (in this example it w
 > **WARNING**
 > Taking a graph snapshot before `lineGraphDidFinishDrawing:` is called may result in a `nil` or only partially rendered image. Take note of when you call this API.
 
-#### WATCH
+#### Apple Watch
 If you need to display a line graph in your WatchKit app, we recommend using this snapshot API to do so. Because WatchKit does not allow custom view objects, you must take a static snapshot of the graph and display it in a `WKInterfaceImage` object.
 
 You can save snapshots like these to a shared location between your iOS app and your Watch app extension. Remember to resize, crop, and properly optimize your images before transferring them to your app extension.
