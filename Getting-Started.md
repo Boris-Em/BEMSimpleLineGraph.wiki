@@ -12,16 +12,16 @@ The other way to install <b>BEMSimpleLineGraph</b>, is to drag and drop the *Cla
 ***
 
 <a name='Set-up'/>
-## Set-up
+## Set Up
 Setting up <b>BEMSimpleLineGraph</b> in your project is simple. If you're familiar with UITableView, then <b>BEMSimpleLineGraph</b> should be a breeze. Follow the steps below to get everything up and running.
 
  1. Import `"BEMSimpleLineGraphView.h"` to the header of your view controller:
 
-         #import "BEMSimpleLineGraphView.h"
+        #import "BEMSimpleLineGraphView.h"
 
  2. Implement the `BEMSimpleLineGraphDelegate` and the `BEMSimpleLineGraphDataSource` to the same view controller:
 
-         @interface YourViewController : UIViewController <BEMSimpleLineGraphDelegate, BEMSimpleLineGraphDataSource>
+        @interface YourViewController : UIViewController <BEMSimpleLineGraphDelegate, BEMSimpleLineGraphDataSource>
 
  3.  BEMSimpleLineGraphView can be initialized in one of two ways. You can either add it directly to your interface (storyboard file) OR through code. Both ways provide the same initialization, just different ways to do the same thing. Use the method that makes sense for your app or project.
 
