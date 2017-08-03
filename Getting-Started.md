@@ -1,7 +1,7 @@
 This page provides all the necessaries to implement <b>BEMSimpleLineGraph</b> to your project, and to draw your first graph!
 <a name='Installation'/>
 ## Installation
-## #CocoaPods
+### CocoaPods
 The easiest way to install <b>BEMSimpleLineGraph</b> is to use <a href="http://cocoapods.org/" target="_blank">CocoaPods</a>. To do so, simply add the following line to your `Podfile`:  
 
     pod 'BEMSimpleLineGraph'
