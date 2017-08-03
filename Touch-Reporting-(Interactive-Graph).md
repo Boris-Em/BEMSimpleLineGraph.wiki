@@ -7,7 +7,7 @@
 
 ***
 
-##Popup Reporting  
+## Popup Reporting  
 When the user touches and drags his finger along the graph, a popup label will appear on top of the closest dot from the user's finger. The label will display the value of the point.  
 To enable Popup Reporting, simply set the BOOL property `enablePopUpReport` to YES.
 ```Objective-C
@@ -18,7 +18,7 @@ self.myGraph.enablePopUpReport = YES;
 
 ***
 
-##Touch Reporting  
+## Touch Reporting  
 When the user touches and drags his finger along the graph, it's possible to retrive the value of the closest point.  
 To do so, first toggle the `enableTouchReport` property:
 ```Objective-C
