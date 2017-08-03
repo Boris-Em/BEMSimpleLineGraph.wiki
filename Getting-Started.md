@@ -1,5 +1,6 @@
 This page provides all the necessaries to implement <b>BEMSimpleLineGraph</b> to your project, and to draw your first graph!
-<a name='Installation'/>
+
+
 ## Installation
 ### CocoaPods
 The easiest way to install <b>BEMSimpleLineGraph</b> is to use <a href="http://cocoapods.org/" target="_blank">CocoaPods</a>. To do so, simply add the following line to your `Podfile`:  
@@ -11,8 +12,8 @@ The other way to install <b>BEMSimpleLineGraph</b>, is to drag and drop the *Cla
 
 ***
 
-<a name='Set-up'/>
 ## Set Up  
+
 Setting up <b>BEMSimpleLineGraph</b> in your project is simple. If you're familiar with UITableView, then <b>BEMSimpleLineGraph</b> should be a breeze. Follow the steps below to get everything up and running.
 
  1. Import `"BEMSimpleLineGraphView.h"` to the header of your view controller:
