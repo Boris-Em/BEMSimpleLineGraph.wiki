@@ -9,3 +9,8 @@ In addition to recording and displaying data, <b>BEMSimpleLineGraph</b> can also
 |Standard deviation    	|`calculateLineGraphStandardDeviation`  |Calculates the standard deviation of all points on the line graph.|
 |Minimum         	|`calculateMinimumPointValue`           |Calculates the minimum value of all points on the line graph.|
 |Maximum           	|`calculateMaximumPointValue`           |Calculates the maximum value of all points on the line graph.|
+
+
+***
+
+Starting soon (and currently on the feature branch), you'll be able to access all calculation operations from the `BEMGraphCalculator` class. `BEMGraphCalculator` is independent from your graph, only needs to be instantiated once per app lifecycle, and can handle more complex operations than previously (including integration and correlation coefficients).
